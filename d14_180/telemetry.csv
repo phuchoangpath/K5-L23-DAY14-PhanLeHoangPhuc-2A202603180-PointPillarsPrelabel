@@ -1,0 +1,12 @@
+file,job_id,canvas_clicks,shortcut_keys,median_click_gap_ms,mean_click_dist_px,keyboard_ratio,active_span_s,top_keys
+d14-telemetry-job31-1795756573418.json,31,3,0,3936,340,0.0,8,
+d14-telemetry-job31-1795756732978.json,31,39,8,2580,171,0.17,127,Delete×3 w×2 b×1 y×1 t×1
+d14-telemetry-job31-1795757185081.json,31,31,7,2821,150,0.18,416,b×5 Delete×2
+d14-telemetry-job31-1795757251240.json,31,10,7,4303,175,0.41,38,Delete×4 b×3
+d14-telemetry-job31-1795757350172.json,31,27,6,2218,127,0.18,77,Delete×3 Ctrl+c×1 Ctrl+v×1 b×1
+d14-telemetry-job31-1795757496647.json,31,47,9,1674,139,0.16,114,b×6 Delete×2 w×1
+d14-telemetry-job31-1795757571410.json,31,26,11,1670,125,0.3,53,b×6 Delete×2 n×1 Ctrl+z×1 Escape×1
+d14-telemetry-job31-1795757710255.json,31,44,4,2120,138,0.08,109,w×1 Ctrl+c×1 Ctrl+v×1 b×1
+d14-telemetry-job31-1795757882027.json,31,37,18,3246,174,0.33,155,l×8 Delete×5 Escape×1 Ctrl+c×1 Ctrl+v×1
+d14-telemetry-job31-1795758030035.json,31,23,8,2816,221,0.26,104,Delete×4 b×4
+d14-telemetry-job31-1795758333605.json,31,67,41,2146,139,0.38,275,l×18 Delete×5 y×5 b×3 a×3
